@@ -53,12 +53,12 @@ in Pokémon TCG Pocket sets.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Stats (GitHub + Forgejo)
 
-[![Profile Details](https://raw.githubusercontent.com/nyxdis/nyxdis/main/profile-summary-card-output/tokyonight/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Contributions on GitHub and Forgejo](cards/profile.svg)](https://git.freyd.is/freydis/profile-cards)
 
-[![Repos per Language](https://raw.githubusercontent.com/nyxdis/nyxdis/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![Most Commit Language](https://raw.githubusercontent.com/nyxdis/nyxdis/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![Repos per language](cards/repos-per-language.svg)](https://git.freyd.is/freydis/profile-cards)
+[![Commits per language](cards/commits-per-language.svg)](https://git.freyd.is/freydis/profile-cards)
 
 ---
 
